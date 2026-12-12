@@ -1,0 +1,19 @@
+resume.tex
+  s_fed068e5ca4a22::t_65b9e88be0787f 123,133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cb5256f68ca51c5b834da77dd0bfc417d98a91ad",
+  "prompts": {},
+  "sessions": {
+    "s_fed068e5ca4a22": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1350b-08e3-76d1-bc7f-4a303a25d784",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Devesh Sangwan <deveshsangwan@PAISAMAC156.local>"
+    }
+  }
+}
